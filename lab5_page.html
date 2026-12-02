@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота № 5 – HTML. Налаштування кольору</title>
+</head>
+<body bgcolor="#FFFDE7" text="#000000">
+
+    <h1 align="center"><font color="#1A237E">Лабораторна робота № 5</font></h1>
+    <p align="center"><font size="4" color="#4E342E">HTML – мова гіпертекстової розмітки. Налаштування кольору в HTML</font></p>
+    <hr>
+
+    <!-- Завдання 4: текст різними шрифтами за допомогою SIZE і H -->
+    <h2><font color="#2E7D32">1. Розміри шрифту (атрибут SIZE тегу FONT)</font></h2>
+    <p>
+        <font size="1">Комп’ютерна мережа – система розподіленого опрацювання інформації (size=1)</font><br>
+        <font size="-1">Комп’ютерна мережа – система розподіленого опрацювання інформації (size=-1, тобто 2)</font><br>
+        <font size="3">Комп’ютерна мережа – система розподіленого опрацювання інформації (size=3)</font><br>
+        <font size="+1">Комп’ютерна мережа – система розподіленого опрацювання інформації (size=+1, тобто 4)</font><br>
+        <font size="5">Комп’ютерна мережа – система розподіленого опрацювання інформації (size=5)</font><br>
+        <font size="6">Комп’ютерна мережа – система (size=6)</font><br>
+        <font size="7">Комп’ютерна мережа (size=7)</font>
+    </p>
+
+    <h2><font color="#2E7D32">2. Розміри шрифту (теги заголовків H1–H6)</font></h2>
+    <h1>Комп’ютерна мережа (H1)</h1>
+    <h2>Комп’ютерна мережа (H2)</h2>
+    <h3>Комп’ютерна мережа (H3)</h3>
+    <h4>Комп’ютерна мережа (H4)</h4>
+    <h5>Комп’ютерна мережа (H5)</h5>
+    <h6>Комп’ютерна мережа (H6)</h6>
+
+    <!-- Завдання 5: зміна кольорів у тексті -->
+    <h2><font color="#2E7D32">3. Зміна кольору тексту</font></h2>
+    <p><font size="4">
+        <font color="red">Локальна</font> мережа об’єднує комп’ютери в межах
+        <font color="blue">одного приміщення</font>, а <font color="green">глобальна</font> –
+        у межах <font color="magenta">міст</font>, <font color="#FF8C00">країн</font> і
+        <font color="#8B4513">континентів</font>. Дані передаються за протоколами
+        <font color="#800080">TCP/IP</font>.
+    </font></p>
+    <p>
+        <font size="4" color="red">Червоний колір</font><br>
+        <font size="4" color="magenta">Бузковий колір</font><br>
+        <font size="4" color="blue">Синій колір</font><br>
+        <font size="4" color="black">Чорний колір</font><br>
+        <font size="4" color="#C9A800">Жовтий колір</font><br>
+        <font size="4" color="green">Зелений колір</font><br>
+        <font size="4" color="gray">Сірий колір</font>
+    </p>
+
+    <!-- Завдання 7: коди кольорів -->
+    <h2><font color="#2E7D32">4. Коди кольорів</font></h2>
+    <table border="1" cellpadding="6" cellspacing="0">
+        <tr bgcolor="#E0E0E0">
+            <th>Колір</th><th>Назва (англ.)</th><th>Шістнадцятковий код</th><th>RGB</th><th>Зразок</th>
+        </tr>
+        <tr><td>Жовтий</td><td>yellow</td><td>#FFFF00</td><td>255, 255, 0</td><td bgcolor="#FFFF00">&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+        <tr><td>Синій</td><td>blue</td><td>#0000FF</td><td>0, 0, 255</td><td bgcolor="#0000FF">&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+        <tr><td>Червоний</td><td>red</td><td>#FF0000</td><td>255, 0, 0</td><td bgcolor="#FF0000">&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+        <tr><td>Фіолетовий</td><td>purple</td><td>#800080</td><td>128, 0, 128</td><td bgcolor="#800080">&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+        <tr><td>Оранжевий</td><td>orange</td><td>#FFA500</td><td>255, 165, 0</td><td bgcolor="#FFA500">&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+        <tr><td>Коричневий</td><td>brown</td><td>#A52A2A</td><td>165, 42, 42</td><td bgcolor="#A52A2A">&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+        <tr><td>Білий</td><td>white</td><td>#FFFFFF</td><td>255, 255, 255</td><td bgcolor="#FFFFFF">&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+        <tr><td>Чорний</td><td>black</td><td>#000000</td><td>0, 0, 0</td><td bgcolor="#000000">&nbsp;&nbsp;&nbsp;&nbsp;</td></tr>
+    </table>
+
+    <!-- Завдання 8: фон сторінки змінено атрибутом bgcolor тегу body -->
+    <p><i>Фон сторінки змінено атрибутом <b>bgcolor="#FFFDE7"</b> тегу &lt;body&gt;.</i></p>
+
+    <!-- Завдання 9: вирівнювання та стилі тексту -->
+    <h2><font color="#2E7D32">5. Вирівнювання тексту</font></h2>
+    <p align="left"><b>Ліворуч:</b> однорангова мережа – це мережа, в якій усі комп’ютери рівноправні, і кожен з них може бути як клієнтом, так і сервером.</p>
+    <p align="right"><b>Праворуч:</b> однорангова мережа – це мережа, в якій усі комп’ютери рівноправні, і кожен з них може бути як клієнтом, так і сервером.</p>
+    <p align="center"><b>По центру:</b> однорангова мережа – це мережа, в якій усі комп’ютери рівноправні, і кожен з них може бути як клієнтом, так і сервером.</p>
+    <p align="justify"><b>По ширині:</b> однорангова мережа – це мережа, в якій усі комп’ютери рівноправні, і кожен з них може бути як клієнтом, так і сервером. Такі мережі прості в інсталяції, не вимагають спеціального адміністратора та доцільні, коли кількість користувачів не перевищує 10–15 осіб, а питання захисту даних не є критичним.</p>
+
+    <h2><font color="#2E7D32">6. Оформлення слів</font></h2>
+    <p><font size="4">
+        <b>жирний</b>,
+        <strong>виділений</strong>,
+        <i>курсив</i>,
+        <s>закреслений</s>,
+        <u>підкреслений</u>,
+        <b><i><u>жирний курсив з підкресленням</u></i></b>.
+    </font></p>
+
+    <!-- Завдання 10: формула води -->
+    <h2><font color="#2E7D32">7. Формула води</font></h2>
+    <p><font size="6" color="#0D47A1">H<sub>2</sub>O</font></p>
+    <p><font size="4">2H<sub>2</sub> + O<sub>2</sub> = 2H<sub>2</sub>O</font></p>
+    <hr>
+
+    <!-- Завдання 6: адреса сторінки -->
+    <p><font size="2" color="gray">Адреса сторінки: <script>document.write(decodeURI(location.href))</script></font></p>
+</body>
+</html>
